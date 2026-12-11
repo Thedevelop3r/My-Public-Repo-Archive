@@ -1,0 +1,50 @@
+body {
+  background-color: #393e46;
+}
+h1 {
+  margin: 30px;
+  font-family: "Lobster", cursive;
+  text-shadow: 5px 0 #232931;
+  font-size: 8rem;
+  color: #4ecca3;
+}
+p {
+  font-size: 2rem;
+  color: #4ecca3;
+  font-family: "Indie Flower", cursive;
+}
+img {
+  width: 80%;
+}
+footer {
+  margin-top: 2%;
+  color: #eeeeee;
+  text-align: center;
+  font-family: "Indie Flower", cursive;
+  letter-spacing: 2px;
+}
+/* custom classes */
+.container {
+  width: 70%;
+  margin: auto;
+  text-align: center;
+}
+.dice {
+  text-align: center;
+  display: inline-block;
+  margin: 10px;
+}
+.roller {
+  text-align: center;
+}
+.rollagain-btn {
+  background-color: #393e46;
+  color: #4ecca3;
+  margin-top: 16px;
+  padding: 15px;
+  font-family: "Lobster", cursive;
+  font-size: 20px;
+}
+.rollagain-btn:hover {
+  background-color: #4f5155;
+}
